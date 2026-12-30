@@ -1,2 +1,4 @@
 # Proje 1 - Uretim Hatti SPC ve Sapma Izleme Paneli
 # Kullanilacak kutuphaneler (pandas, plotly, streamlit vb.) sonraki adimlarda buraya eklenecektir.
+# Proje 1 - Uretim Hatti SPC ve Sapma Izleme Paneli
+pandas

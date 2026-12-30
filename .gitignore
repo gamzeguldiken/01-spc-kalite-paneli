@@ -1,0 +1,15 @@
+# Sanal ortam klasörü (GitHub'a yüklenmez)
+.venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+
+# Gizli anahtarlar ve şifreler
+.env
+
+# Kişisel editör ayarları
+.vscode/
+
+# Windows sistem dosyaları
+Thumbs.db

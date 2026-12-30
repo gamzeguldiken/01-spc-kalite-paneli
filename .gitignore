@@ -13,3 +13,5 @@ __pycache__/
 
 # Windows sistem dosyaları
 Thumbs.db
+# Uretilen gecici grafik dosyalari (GitHub'a yuklenmez)
+grafikler/
